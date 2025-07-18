@@ -1,0 +1,88 @@
+{
+  "label": "S4 Dark Theme",
+  "type": "dark",
+  "scope": "source.s4",
+  "colors": {
+    "editor.foreground": "#c274b3",
+    "editor.background": "#0c0e12",
+    "editor.selectionBackground": "#011346",
+    "editorCursor.foreground": "#ff6361",
+    "editorWhitespace.foreground": "#61759b"
+  },
+  "tokenColors": [
+    {
+      "scope": "source.s4 object.s4",
+      "settings": {
+        "foreground": "#eba98d",
+        "fontStyle": "bold" 
+      }
+    },
+    {
+      "scope": "source.s4 object.text.s4",
+      "settings":{
+        "foreground": "#eba98d"
+    }
+    },
+    {
+      "scope": "source.s4 description.s4",
+      "settings": {
+        "foreground": "#cb5d45",
+        "fontStyle": "bold"  
+      }
+    },
+    {
+      "scope":"source.s4 description.text.s4",
+      "settings":{
+        "foreground": "#cb5d45"
+      }
+    },
+    {
+      "scope": "source.s4 comment.block.s4",
+      "settings": {
+        "foreground": "#72b988" 
+      }
+    },
+    {
+      "scope": "source.s4 morph.text.s4",
+      "settings": {
+        "foreground": "#f5b9b9"
+      }
+    },
+    {
+      "scope": "source.s4 morph .s4",
+      "settings": {
+        "foreground": "#f5b9b9"
+      }
+    },
+    {
+      "scope": "source.s4 prop.s4",
+      "settings": {
+        "foreground": "#9987e3"
+      }
+    },
+    {
+      "scope":"source.s4 index.text.s4",
+      "settings":{
+        "foreground": "#ffffff"
+      }
+    },
+    {
+      "scope":"source.s4 index.s4",
+      "settings":{
+        "foreground": "#cb5d45"
+      }
+    },
+    {
+      "scope": "source.s4 string.text.s4",
+      "settings": {
+        "foreground": "#538de6"
+      }
+    },
+    {
+      "scope": "source.s4 value.text.s4",
+      "settings":{
+        "foreground": "#fac4c4"
+      }
+    }
+  ]
+}

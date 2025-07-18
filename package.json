@@ -1,0 +1,86 @@
+{
+  "name": "s4-support",
+  "displayName": "s4 Syntax Highlighter",
+  "description": "An extension which adds syntax highlighting and support for Simplified Semantic System Markup Language files",
+  "version": "1.1.1",
+  "icon": "s4-icon.png",
+  "publisher": "TradezoneDevelopmentInc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tradezone-Development-Inc/s4-Support-Extension-for-VSCode.git"
+  },
+  "engines": {
+    "vscode": "^1.77.3"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "language": "s4",
+        "scopeName": "source.s4",
+        "path": "./syntaxes/s4.tmLanguage.json"
+      },
+      {
+        "language": "s3ml",
+        "scopeName": "source.s4",
+        "path": "./syntaxes/s4.tmLanguage.json"
+      }
+    ],
+    "languages": [
+      {
+        "id": "s4",
+        "aliases": [
+          "Simplified Semantic System Markup Language",
+          "s4"
+        ],
+        "extensions": [
+          ".s4"
+        ],
+        "configuration": "./syntaxes/s4.tmLanguage.json",
+        "icon": {
+          "light": "./themes/images/s4-file-icon.svg",
+          "dark": "./themes/images/s4-file-icon.svg"
+        }
+      },
+      {
+        "id": "s3ml",
+        "aliases": [
+          "Simplified Semantic System Markup Language",
+          "s3ml"
+        ],
+        "extensions": [
+          ".s3ml"
+        ],
+        "configuration": "./syntaxes/s4.tmLanguage.json",
+        "icon": {
+          "light": "./themes/images/s3ml-file-icon.svg",
+          "dark": "./themes/images/s3ml-file-icon.svg"
+        }
+      }
+    ],
+    "themes": [
+      {
+        "label": "Dark+",
+        "uiTheme": "vs-dark",
+        "path": "./themes/s4-dark-theme.json"
+      },
+      {
+        "label": "S4 Light Theme",
+        "uiTheme": "vs",
+        "path": "./themes/s4-light-theme.json"
+      },
+      {
+        "label": "S3ML Dark Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/s4-dark-theme.json"
+      },
+      {
+        "label": "S3ML Light Theme",
+        "uiTheme": "vs",
+        "path": "./themes/s4-light-theme.json"
+      }
+    ]
+  }
+}

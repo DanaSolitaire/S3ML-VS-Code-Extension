@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "s4",
+  "scopeName": "source.s4",
+  "patterns": [
+    {
+      "name": "description.text.s4",
+      "begin": "~",
+      "end": "~",
+      "patterns": [
+        {
+          "match": "^[^~]+$"
+        }
+      ],
+      "captures": {
+        "0": {
+          "name": "description.s4"
+        }
+      }
+    },
+    {
+      "name": "object.s4",
+      "begin": "<",
+      "end": ">",
+      "patterns": [
+        {
+          "match": "^[^#]+$",
+          "name":  "object.text.s4"
+        }
+      ]
+    },
+    {
+      "name": "comment.block.s4",
+      "begin": "#",
+      "end": "#",
+      "patterns": [
+        {
+          "match": "^[^#]+$",
+          "name": "comment.s4"
+        }
+      ]
+    },
+    {
+      "name": "prop.s4",
+      "match": "-[^-]+:"
+    },
+    {
+      "name": "morph.text.s4",
+      "begin": "{",
+      "end": "}",
+      "patterns": [
+        {
+          "match": "^[^#]+$"
+        }
+      ],
+      "captures": {
+        "0": {
+          "name": "morph.s4"
+        }
+      }
+    },
+    { 
+      "name": "index.text.s4",
+      "begin": "\\[",
+      "end": "\\]",
+      "patterns": [
+        {
+          "match": "^[^\\]]+$"
+        }
+      ],
+      "captures": {
+        "0": {
+          "name": "index.s4"
+        }
+      }
+    },
+    { 
+      "name": "value.s4",
+      "match": "'([^'\\\\]+)'",
+      "captures": {
+        "0": {
+          "name": "value.text.s4"
+        }
+      }
+    },
+    {
+      "name": "string.s4", 
+      "match": "\"([^\"\\\\]+)\"",
+      "captures": {
+        "0": {
+          "name": "string.text.s4"
+        }
+      }
+     }
+  ],
+  "completions": [
+    { "trigger": "<", "content": "<$0>" },
+    { "trigger": "~", "content": "~$0~" }
+  ] 
+}
