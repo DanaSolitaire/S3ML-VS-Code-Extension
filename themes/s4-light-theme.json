@@ -50,7 +50,7 @@
       }
     },
     {
-      "scope": "source.s4 morph .s4",
+      "scope": "source.s4 morph.s4",
       "settings": {
         "foreground": "#f5b9b9"
       }

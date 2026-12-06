@@ -25,7 +25,7 @@
       "patterns": [
         {
           "match": "^[^#]+$",
-          "name":  "object.text.s4"
+          "name": "object.text.s4"
         }
       ]
     },
@@ -84,17 +84,13 @@
       }
     },
     {
-      "name": "string.s4", 
+      "name": "string.s4",
       "match": "\"([^\"\\\\]+)\"",
       "captures": {
         "0": {
           "name": "string.text.s4"
         }
       }
-     }
-  ],
-  "completions": [
-    { "trigger": "<", "content": "<$0>" },
-    { "trigger": "~", "content": "~$0~" }
-  ] 
+    }
+  ]
 }
